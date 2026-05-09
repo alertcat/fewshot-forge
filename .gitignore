@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+*.egg-info/
+
+# Vercel
+.vercel/
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Intermediate / scratch files (do not ship)
+fewshot-forge/v0_response*.json
+fewshot-forge/v0_page.tsx
+fewshot-forge/app_page_real.tsx
+fewshot-forge/v0_prompt.txt
+fewshot-forge/data/demo_data_for_v0.json
+fewshot-forge/data/corpus_for_api.json
+fewshot-forge/data/adapt_state.json
+fewshot-forge/demo_screenshot.png
